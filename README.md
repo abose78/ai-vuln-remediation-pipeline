@@ -2,7 +2,7 @@
 
 A working demo of a DevSecOps idea: scan every commit with **CodeQL**, raise **GitHub Advanced Security** alerts, and (next phase) let **GitHub Copilot** propose fixes as pull requests for a human to review.
 
-The application under test is an unmodified copy of [OWASP Juice Shop](https://github.com/juice-shop/juice-shop), an intentionally insecure web app, so there are always real vulnerabilities to find.
+The application under test is an unmodified copy of [OWASP Juice Shop](https://github.com/juice-shop/juice-shop), an intentionally insecure web app, so there are real vulnerabilities to find.
 
 > **Warning:** This code is deliberately vulnerable. Do not deploy it anywhere reachable from the internet.
 
